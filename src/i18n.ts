@@ -30,6 +30,8 @@ const ar: Record<string, string> = {
 
   // Category (only the "Soon" badge; category names stay English)
   'category.soon': 'قريباً',
+  'category.back': 'العودة إلى الفئات',
+  'category.subDesc': 'اختر نوع المنتج.',
 
   // Ecosystem
   'device.backCategories': 'العودة إلى الفئات',

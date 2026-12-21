@@ -127,7 +127,7 @@ export const Layout = ({ children }: { children: React.ReactNode }) => {
             <div className="bg-white/80 backdrop-blur-xl border border-gray-200/60 rounded-full px-2 py-1.5 shadow-sm shadow-gray-200/30 overflow-x-auto max-w-[90vw] sm:max-w-none no-scrollbar">
               <nav className="flex items-center min-w-max px-2">
                 {steps.map((step, idx) => {
-                  const isActive = idx === currentStepIndex || (currentView === 'device-type' && step.id === 'category');
+                  const isActive = idx === currentStepIndex || ((currentView === 'device-type' || currentView === 'sub-category') && step.id === 'category');
                   const isCompleted = idx < currentStepIndex;
 
                   return (

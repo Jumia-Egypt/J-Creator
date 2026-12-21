@@ -37,7 +37,8 @@ const Router = ({ catalogVersion: _catalogVersion }: { catalogVersion: number })
   const renderView = () => {
     switch (currentView) {
       case 'landing': return <LandingScreen />;
-      case 'category': return <CategoryScreen />;
+      case 'category':
+      case 'sub-category': return <CategoryScreen />;
       case 'device-type': return <DeviceTypeScreen />;
       case 'brand': return <BrandScreen />;
       case 'model': return <ModelScreen />;

@@ -1,6 +1,7 @@
 export type ViewState = 
   | 'landing'
   | 'category'
+  | 'sub-category'
   | 'device-type'
   | 'brand'
   | 'model'
@@ -14,6 +15,8 @@ export interface Category {
   name: string;
   icon: string; // lucide icon name or type
   available: boolean;
+  // Second level (e.g. Phones and Accessories under "Phones & Accessories").
+  children?: Category[];
 }
 
 export interface DeviceType {

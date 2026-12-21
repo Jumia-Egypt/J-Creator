@@ -3,9 +3,25 @@ import { sb } from './supabase';
 
 export const categories: Category[] = [
   { id: 'phones', name: 'Phones', icon: 'Smartphone', available: true },
+  {
+    id: 'phones-accessories', name: "Phones' Accessories", icon: 'Headphones', available: true,
+    children: [
+      { id: 'smart-watches', name: 'Smart Watches', icon: 'Watch', available: false },
+      { id: 'over-ear-headsets', name: 'Over-Ear Bluetooth Headsets', icon: 'Headphones', available: false },
+      { id: 'in-ear-headsets', name: 'In-Ear Bluetooth Headsets (Earbuds)', icon: 'Earbuds', available: false },
+      { id: 'wall-chargers', name: 'Wall Chargers', icon: 'Plug', available: false },
+      { id: 'car-chargers', name: 'Car Chargers', icon: 'Car', available: false },
+      { id: 'power-banks', name: 'Power Banks', icon: 'BatteryCharging', available: false },
+      { id: 'cables', name: 'Cables', icon: 'Cable', available: false },
+      { id: 'bluetooth-speakers', name: 'Portable Bluetooth Speakers', icon: 'Speaker', available: false },
+    ],
+  },
   { id: 'tablets', name: 'Tablets', icon: 'Tablet', available: false },
-  { id: 'accessories', name: 'Accessories', icon: 'Headphones', available: false },
   { id: 'laptops', name: 'Laptops', icon: 'Laptop', available: false },
+  { id: 'tvs', name: 'TVs', icon: 'Tv', available: false },
+  { id: 'small-appliances', name: 'Small Appliances', icon: 'Blend', available: false },
+  { id: 'medium-appliances', name: 'Medium Appliances', icon: 'Microwave', available: false },
+  { id: 'large-appliances', name: 'Large Appliances', icon: 'WashingMachine', available: false },
 ];
 
 export const deviceTypes: DeviceType[] = [
